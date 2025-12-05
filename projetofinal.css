@@ -1,0 +1,125 @@
+/* --- Estilos Globais --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #9b7544; /* Cor de fundo - Marrom Café */
+    color: #dcdcdc; /* Cor do texto - Cinza Claro */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* --- Cabeçalho --- */
+header {
+    padding: 80px 0 20px 0;
+}
+
+/* Estilo para a Imagem do Logo (Novo) */
+.logo {
+    /* Define um tamanho padrão para a logo */
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Torna a imagem circular (ótimo para logos de café) */
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #f0e6d2; /* Borda cor de creme para contraste */
+}
+
+/* Estilo para o título principal (ou h1) */
+h1 {
+    font-size: 2.8em; /* Aumentado um pouco para destaque */
+    margin-bottom: 10px;
+    color: #f5f5f5; /* Quase branco */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); /* Sombra suave no texto */
+}
+
+/* subtítulo */
+.subtitle {
+    font-size: 1.3em; /* Aumentado um pouco */
+    margin-bottom: 40px;
+    color: #f0e6d2; /* Cor de creme */
+}
+
+/* --- Botão "Ver o Menu" --- */
+.btn {
+    background-color: #6d4b29; /* Marrom mais escuro */
+    color: white;
+    padding: 18px 35px; /* Botão maior */
+    text-decoration: none;
+    border-radius: 8px; /* Cantos arredondados */
+    font-size: 1.3em;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    display: inline-block;
+    border: none;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3); /* Sombra para profundidade */
+    margin-top: 20px; /* Separado do parágrafo que o antecede */
+    margin-bottom: 40px; /* Espaço para o rodapé implícito */
+}
+
+/* Estilo ao passar o mouse sobre o botão */
+.btn:hover {
+    background-color: #835939; /* Altera a cor no hover */
+    transform: translateY(-2px); /* Efeito de "levantar" */
+}
+
+/* --- Seções de Conteúdo --- */
+section {
+    padding: 60px 0;
+    border-top: 1px solid #555;
+    background-color: rgba(0, 0, 0, 0.1); /* Fundo levemente escuro para destaque */
+    margin-top: 10px;
+}
+
+section:first-of-type {
+    margin-top: 0; /* Remove margem superior da primeira seção */
+    border-top: none;
+}
+
+/* Estilo para os títulos da seção */
+section h2 {
+    font-size: 2.2em;
+    margin-bottom: 25px;
+    color: #f5f5f5;
+    border-bottom: 2px solid #a06f41; /* Linha de destaque */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Estilo para o parágrafo da história */
+.about-text {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+/* Estilo para os parágrafos de contato */
+.contact-info p {
+    margin: 10px 0;
+    font-size: 1.1em;
+}
+
+/* Estilo para o contêiner de links de redes sociais */
+.social-links {
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px dashed #777; /* Linha tracejada */
+}
+
+/* Estilo para os links das redes sociais */
+.social-links a {
+    color: #dcdcdc;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+/* Estilo ao passar o mouse sobre os links sociais */
+.social-links a:hover {
+    color: #f0e6d2; /* Cor de creme no hover */
+}

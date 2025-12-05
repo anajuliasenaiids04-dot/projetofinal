@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Cafeteria Grão e Sabor</title>
+    
+    <style>
+        /* [COLE O NOVO CSS COMPLETO AQUI] */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #9b7544;
+            color: #dcdcdc;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 850px; /* Aumentei um pouco a largura para as imagens */
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* --- Cabeçalho do Menu (Manter o padrão) --- */
+        header {
+            padding: 40px 0 20px 0;
+            border-bottom: 2px solid #a06f41;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #f5f5f5;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+        }
+
+        /* --- Estilo das Seções de Categoria (Manter o padrão) --- */
+        .menu-section {
+            background-color: #a06f41;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .menu-section h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #f0e6d2;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #6d4b29;
+            padding-bottom: 5px;
+            display: block;
+        }
+
+        /* --- Estilo dos Itens do Menu ATUALIZADO --- */
+        .menu-item {
+            display: flex;
+            align-items: center; /* Alinha verticalmente os itens no centro */
+            padding: 15px 0;
+            border-bottom: 1px dashed #c0a07a;
+            font-size: 1.1em;
+            gap: 15px; /* Espaço entre a imagem e o texto */
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        /* Estilo da Imagem do Item (Novo) */
+        .item-img {
+            width: 80px; /* Tamanho da imagem */
+            height: 80px;
+            object-fit: cover; /* Garante que a imagem preencha o espaço sem distorção */
+            border-radius: 8px; /* Cantos arredondados na imagem */
+            border: 2px solid #6d4b29;
+        }
+
+        /* Estilo da Área de Texto e Preço */
+        .item-details {
+            flex-grow: 1; /* Permite que esta área ocupe o espaço restante */
+            text-align: left; /* Alinha o texto dentro desta div à esquerda */
+        }
+
+        .item-info {
+            display: flex;
+            justify-content: space-between; /* Coloca nome/descrição à esquerda e preço à direita */
+            align-items: flex-start;
+        }
+
+        .item-name-group {
+            max-width: 70%;
+        }
+
+        .item-name {
+            font-weight: bold;
+            color: #f5f5f5;
+            display: block;
+        }
+
+        .item-description {
+            display: block;
+            font-size: 0.9em;
+            font-style: italic;
+            color: #e0e0e0;
+            font-weight: normal;
+        }
+
+        .item-price {
+            font-weight: bold;
+            color: #ffe066; /* Amarelo/Dourado para o preço */
+            font-size: 1.2em;
+            white-space: nowrap; /* Evita quebra de linha no preço */
+            margin-left: 10px; /* Espaço entre a descrição e o preço */
+        }
+
+        /* --- Estilo do botão Voltar (Manter o padrão) --- */
+        .btn-back {
+            background-color: #6d4b29;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+            display: inline-block;
+            margin-top: 30px;
+            margin-bottom: 50px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-back:hover {
+            background-color: #835939;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>Nosso Menu Completo</h1>
+            <p class="subtitle">Delícias preparadas com os melhores grãos e ingredientes frescos!</p>
+        </header>
+
+        <div class="menu-section">
+            <h2>☕ Cafés Especiais</h2>
+            
+            <div class="menu-item">
+                <img src="cafe_espresso.jpg" alt="Foto de um Espresso Clássico" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Espresso Clássico</span>
+                            <span class="item-description">Dose pura do nosso blend premium.</span>
+                        </div>
+                        <span class="item-price">R$ 6,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="latte_caramelo.jpg" alt="Foto de um Latte Caramelo" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Latte Caramelo</span>
+                            <span class="item-description">Espresso, leite vaporizado e calda de caramelo caseira.</span>
+                        </div>
+                        <span class="item-price">R$ 14,50</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="mocha_gelado.jpg" alt="Foto de um Mocha Gelado" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Mocha Gelado da Casa</span>
+                            <span class="item-description">Café, chocolate, leite e muito gelo. Perfeito para o calor!</span>
+                        </div>
+                        <span class="item-price">R$ 16,00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="cafe_coado.jpg" alt="Foto de um Café Coado" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Café Coado (Hario V60)</span>
+                            <span class="item-description">Grãos selecionados coados na hora, suave e aromático.</span>
+                        </div>
+                        <span class="item-price">R$ 12,00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2>🍰 Doces & Sobremesas</h2>
+            
+            <div class="menu-item">
+                <img src="bolo_cenoura.jpg" alt="Foto de uma Fatia de Bolo de Cenoura" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Bolo de Cenoura com Cobertura de Chocolate</span>
+                            <span class="item-description">Fatia generosa e irresistível.</span>
+                        </div>
+                        <span class="item-price">R$ 10,00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="cheesecake.jpg" alt="Foto de um Cheesecake" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Cheesecake de Frutas Vermelhas</span>
+                            <span class="item-description">Cremoso e refrescante.</span>
+                        </div>
+                        <span class="item-price">R$ 18,00</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="pao_mel.jpg" alt="Foto de um Pão de Mel Tradicional" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Pão de Mel Tradicional</span>
+                            <span class="item-description">Coberto com chocolate meio amargo.</span>
+                        </div>
+                        <span class="item-price">R$ 7,50</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-section">
+            <h2>🥐 Salgados</h2>
+            
+            <div class="menu-item">
+                <img src="pao_queijo.jpg" alt="Foto de Pão de Queijo" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Pão de Queijo (Unidade)</span>
+                            <span class="item-description">Crosta crocante e interior macio.</span>
+                        </div>
+                        <span class="item-price">R$ 4,50</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="croissant.jpg" alt="Foto de um Croissant de Presunto e Queijo" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Croissant de Presunto e Queijo</span>
+                            <span class="item-description">Massa folhada, ideal para um lanche rápido.</span>
+                        </div>
+                        <span class="item-price">R$ 11,00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-item">
+                <img src="torta_palmito.jpg" alt="Foto de uma Torta Integral de Palmito" class="item-img">
+                <div class="item-details">
+                    <div class="item-info">
+                        <div class="item-name-group">
+                            <span class="item-name">Torta Integral de Palmito</span>
+                            <span class="item-description">Opção saudável e saborosa.</span>
+                        </div>
+                        <span class="item-price">R$ 13,00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="btn-back">⬅️ Voltar para a Página Inicial</a>
+        
+    </div>
+</body>
+</html>
